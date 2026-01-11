@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>מתמטיקה לכיתה ח</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <aside class="sidebar">
+        <h2>📘 מתמטיקה ח'</h2>
+
+        <div class="menu-group">
+            <h3>פונקציות קוויות</h3>
+            <button onclick="loadTopic('slope')">שיפוע משתי נקודות</button>
+            <button onclick="loadTopic('slopeMeaning')">משמעות השיפוע</button>
+            <button onclick="loadTopic('lineEquation')">משוואת הישר</button>
+            <button onclick="loadTopic('xIntercept')">חיתוך עם ציר X</button>
+            <button onclick="loadTopic('yIntercept')">חיתוך עם ציר Y</button>
+            <button onclick="loadTopic('pointOnLine')">האם נקודה על הישר?</button>
+            <button onclick="loadTopic('parallelLines')">ישרים מקבילים</button>
+        </div>
+
+        <div class="menu-group">
+            <h3>אלגברה</h3>
+            <button onclick="loadTopic('linearEquation')">משוואות עם נעלם אחד</button>
+            <button onclick="loadTopic('transposing')">העברת אגפים</button>
+        </div>
+
+        <div class="menu-group">
+            <h3>גיאומטריה & נתונים</h3>
+            <button onclick="loadTopic('triangles')">יסודות במשולשים</button>
+            <button onclick="loadTopic('triangleTheorems')">משפטי התכנסות</button>
+            <button onclick="loadTopic('angles')">זוויות</button>
+            <button onclick="loadTopic('graphs')">קריאת גרפים</button>
+            <button onclick="loadTopic('medianRightTriangle')">תיכון במשולש ישר זווית</button>
+        </div>
+    </aside>
+
+    <main class="content">
+        <h1 id="topicTitle">ברוכים הבאים</h1>
+
+        <section class="card">
+            <h2>הסברים ברורים</h2>
+            <p id="explanation">בחרו נושא מהתפריט כדי להתחיל.</p>
+        </section>
+
+        <section class="card">
+            <h2>סרטוני לימוד</h2>
+            <p>כאן ניתן להוסיף סרטונים בהמשך.</p>
+        </section>
+
+        <section class="card">
+            <h2>משחקונים אינטראקטיביים</h2>
+            <div id="gameArea">בחרו נושא כדי לשחק</div>
+        </section>
+    </main>
+</div>
+
+<!-- AI Assistant -->
+<div class="ai-assistant">
+    <div class="ai-header">🤖 עוזר לימודי</div>
+    <div class="ai-body"></div>
+    <input type="text" placeholder="שאל שאלה ולחץ Enter">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
